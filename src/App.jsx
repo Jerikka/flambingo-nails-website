@@ -1,122 +1,126 @@
-import { useState } from 'react'
-import heroImg from './assets/hero.png'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import './App.css'
+import { useState } from 'react';
+import './App.css';
 
 function App() {
-  const [count, setCount] = useState(0)
+  const [menuOpen, setMenuOpen] = useState(false);
+
+  const bookingUrl = 'https://www.instagram.com/flambingonailss/';
 
   return (
-    <>
-      <section id="center">
-        <div className="hero">
-          <img src={heroImg} className="base" width="170" height="179" alt="" />
-          <img src={reactLogo} className="framework" alt="React logo" />
-          <img src={viteLogo} className="vite" alt="Vite logo" />
-        </div>
-        <div>
-          <h1>Get started</h1>
-          <p>
-            Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
-          </p>
-        </div>
-        <button
-          type="button"
-          className="counter"
-          onClick={() => setCount((count) => count + 1)}
+    <div className="website">
+
+      <header className="navbar">
+
+        <a href="#home" className="brand">
+          <span className="brand-star">✦</span>
+          <span className="brand-name">FLAMBINGO</span>
+          <span className="brand-script">Nails</span>
+        </a>
+
+        <nav className={`nav-links ${menuOpen ? 'open' : ''}`}>
+          <a href="#home" className="active">Home</a>
+          <a href="#services">Services</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#policies">Policies</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <a
+          className="nav-book-button"
+          href={bookingUrl}
+          target="_blank"
+          rel="noreferrer"
         >
-          Count is {count}
+          Book Now
+        </a>
+
+        <button
+          className="menu-toggle"
+          aria-label="Toggle navigation"
+          aria-expanded={menuOpen}
+          onClick={() => setMenuOpen(!menuOpen)}
+        >
+          {menuOpen ? '×' : '☰'}
         </button>
-      </section>
 
-      <div className="ticks"></div>
+      </header>
 
-      <section id="next-steps">
-        <div id="docs">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#documentation-icon"></use>
-          </svg>
-          <h2>Documentation</h2>
-          <p>Your questions, answered</p>
-          <ul>
-            <li>
-              <a href="https://vite.dev/" target="_blank">
-                <img className="logo" src={viteLogo} alt="" />
-                Explore Vite
-              </a>
-            </li>
-            <li>
-              <a href="https://react.dev/" target="_blank">
-                <img className="button-icon" src={reactLogo} alt="" />
-                Learn more
-              </a>
-            </li>
-          </ul>
-        </div>
-        <div id="social">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#social-icon"></use>
-          </svg>
-          <h2>Connect with us</h2>
-          <p>Join the Vite community</p>
-          <ul>
-            <li>
-              <a href="https://github.com/vitejs/vite" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#github-icon"></use>
-                </svg>
-                GitHub
-              </a>
-            </li>
-            <li>
-              <a href="https://chat.vite.dev/" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#discord-icon"></use>
-                </svg>
-                Discord
-              </a>
-            </li>
-            <li>
-              <a href="https://x.com/vite_js" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#x-icon"></use>
-                </svg>
-                X.com
-              </a>
-            </li>
-            <li>
-              <a href="https://bsky.app/profile/vite.dev" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#bluesky-icon"></use>
-                </svg>
-                Bluesky
-              </a>
-            </li>
-          </ul>
-        </div>
-      </section>
+      <main>
 
-      <div className="ticks"></div>
-      <section id="spacer"></section>
-    </>
-  )
+        <section className="hero" id="home">
+
+          <div className="hero-content">
+
+            <div className="accent-line"></div>
+
+            <h1>
+              Nails with
+              <span className="hero-script">
+                Personality.
+              </span>
+            </h1>
+
+            <p className="hero-description">
+              Custom nail sets, creative designs
+              and a vibe that’s always welcoming.
+            </p>
+
+            <div className="hero-buttons">
+
+              <a
+                href={bookingUrl}
+                className="primary-button"
+                target="_blank"
+                rel="noreferrer"
+              >
+                Book Now
+              </a>
+
+              <a href="#gallery" className="gallery-link">
+                Explore My Work
+              </a>
+
+            </div>
+
+          </div>
+
+          <div className="hero-art">
+
+            <div className="pink-shape"></div>
+
+            <div className="polaroid photo-one">
+              <div className="photo-placeholder">
+                Nail Photo 1
+              </div>
+              <div className="tape"></div>
+            </div>
+
+            <div className="polaroid photo-two">
+              <div className="photo-placeholder">
+                Nail Photo 2
+              </div>
+            </div>
+
+            <div className="polaroid photo-three">
+              <div className="photo-placeholder">
+                Nail Photo 3
+              </div>
+            </div>
+
+            <div className="art-caption">
+              Custom<br />Sets
+            </div>
+
+            <span className="art-heart">♡</span>
+
+          </div>
+
+        </section>
+
+      </main>
+
+    </div>
+  );
 }
 
-export default App
+export default App;
