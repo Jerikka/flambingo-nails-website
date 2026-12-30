@@ -331,3 +331,98 @@
   }
 
 }
+
+/* Hero and branding refinements */
+
+.brand-script {
+  position: relative;
+}
+
+.brand-script::before,
+.brand-script::after {
+  content: '';
+  position: absolute;
+  top: 55%;
+  width: 30px;
+  height: 2px;
+  background-color: var(--pink);
+}
+
+.brand-script::before {
+  left: -42px;
+}
+
+.brand-script::after {
+  right: -42px;
+}
+
+.hero {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+}
+
+.hero-art {
+  width: 100%;
+  min-height: 0;
+  aspect-ratio: 1 / 1.05;
+}
+
+.photo-two {
+  top: 43%;
+}
+
+.photo-three {
+  top: 28%;
+}
+
+.art-heart {
+  bottom: 1%;
+  right: 8%;
+  z-index: 3;
+}
+
+.primary-button::after {
+  content: '→';
+  font-family: var(--body-font);
+  margin-left: 15px;
+}
+
+.nav-book-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.nav-book-button::before {
+  content: '';
+  width: 21px;
+  height: 21px;
+  border: 2px solid currentColor;
+  border-radius: 4px;
+  background: linear-gradient(
+    currentColor,
+    currentColor
+  ) center 5px / 100% 2px no-repeat;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+
+  .brand-script::before,
+  .brand-script::after {
+    width: 18px;
+  }
+
+  .brand-script::before {
+    left: -25px;
+  }
+
+  .brand-script::after {
+    right: -25px;
+  }
+
+  .nav-book-button::before {
+    display: none;
+  }
+}
