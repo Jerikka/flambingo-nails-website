@@ -89,26 +89,49 @@ function App() {
             <div className="pink-shape"></div>
 
             <div className="polaroid photo-one">
-              <div className="photo-placeholder">
-                Nail Photo 1
-              </div>
+              <img 
+              src="/images/hero/hero-1.webp"
+              alt="Pink French tip nails"
+              className="nail-photo"
+              />
               <div className="tape"></div>
             </div>
 
             <div className="polaroid photo-two">
-              <div className="photo-placeholder">
-                Nail Photo 2
-              </div>
+              <img
+              src="/images/gallery/img_0306.webp"
+              alt="long nail set with charms & designs"
+              className="nail-photo"
+              />
             </div>
 
             <div className="polaroid photo-three">
-              <div className="photo-placeholder">
-                Nail Photo 3
+              <div className="photo-crop">
+                <img
+                src="/images/gallery/img_4712.webp"
+                alt="Custom black & white nails"
+                className="nail-photo"
+                />
               </div>
             </div>
 
-            <div className="art-caption">
-              Custom<br />Sets
+            <div className="art-caption">Custom<br />Sets
+              <svg
+              className="custom-sets-arrow"
+              viewBox="0 0 90 80"
+              fill="none"
+              aria-hidden="true"
+              >
+              <path
+                d="M76 5 C88 30, 65 53, 24 68
+                M24 68 L34 48
+                M24 68 L45 70"
+                stroke="currentColor"
+                strokeWidth="3.5"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+              />
+              </svg>
             </div>
 
             <span className="art-heart">♡</span>
