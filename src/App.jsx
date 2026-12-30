@@ -139,7 +139,77 @@ function App() {
           </div>
 
         </section>
+      {/* More Than Just Nails */}
+      <section className="experience">
+        <div className="experience-heading">
+          <h2>
+            More<br />
+            than just<br />
+            nails.
+          </h2>
+          <div className="experience-underline"></div>
+        </div>
 
+        <div className="experience-feature">
+          <svg
+          className="experience-icon sparkle-icon"
+          viewBox="0 0 64 64"
+          fill="currentColor"
+          aria-hidden="true"
+          >
+            <path d="M26 6 Q26 28 4 34 Q26 40 26 62 Q32 40 48 34 Q32 28 26 6Z" />
+            <path d="M49 0 Q49 14 36 16 Q49 20 49 32 Q53 20 64 16 Q53 14 49 0Z" />
+          </svg>
+
+          <div className="experience-copy">
+            <h3>Custom Sets</h3>
+            <p>Designs that are unique to you.</p>
+          </div>
+        </div>
+
+        <div className="experience-feature">
+
+          <svg
+            className="experience-icon"
+            viewBox="0 0 64 64"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="3.5"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M32 55 C25 49 5 35 5 20 C5 5 24 2 32 16 C40 2 59 5 59 20 C59 35 39 49 32 55Z" />
+          </svg>
+
+          <div className="experience-copy">
+            <h3>Good Energy</h3>
+            <p>A laid-back, welcoming experience.</p>
+          </div>
+
+        </div>
+
+        <div className="experience-feature">
+            <svg
+              className="experience-icon"
+              viewBox="0 0 64 64"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="3.5"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              aria-hidden="true"
+            >
+              <rect x="5" y="12" width="54" height="46" rx="7" />
+              <path d="M18 5 V19 M46 5 V19 M5 30 H59" />
+            </svg>
+            <div className="experience-copy">
+              <h3>Reliable Booking</h3>
+              <p>Easy scheduling and reminders.</p>
+            </div>
+
+        </div>
+      </section>
       </main>
 
     </div>
