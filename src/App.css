@@ -555,3 +555,169 @@
   }
 
 }
+
+/* Gallery */
+.gallery-section {
+  width: 92%;
+  max-width: 1350px;
+  margin: 0 auto 45px;
+}
+
+.gallery-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 24px;
+}
+
+.gallery-heading {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.gallery-heading h2 {
+  font-family: var(--heading-font);
+  font-size: clamp(38px, 5vw, 65px);
+  font-weight: 400;
+  letter-spacing: -2px;
+  line-height: 1.1;
+  margin: 0;
+}
+
+.gallery-accent {
+  width: 75px;
+  height: 6px;
+  border-radius: 10px;
+  background-color: var(--raspberry);
+}
+
+.view-gallery-link {
+  font-family: var(--heading-font);
+  font-size: 24px;
+  border-bottom: 2px solid var(--raspberry);
+  padding-bottom: 5px;
+  white-space: nowrap;
+  transition: color 0.2s;
+}
+
+.view-gallery-link:hover {
+  color: var(--raspberry);
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.gallery-photo {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 18px;
+}
+
+/* Full Gallery Page */
+.full-gallery {
+  padding-top: 55px;
+}
+
+.full-gallery-heading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.full-gallery-heading h1 {
+  font-family: var(--heading-font);
+  font-size: clamp(55px, 7vw, 100px);
+  font-weight: 400;
+  letter-spacing: -4px;
+  line-height: 1.1;
+}
+
+.full-gallery-heading h1 span {
+  color: var(--raspberry);
+}
+
+.full-gallery-heading p {
+  font-family: var(--heading-font);
+  font-style: italic;
+  font-size: 26px;
+  margin-top: 12px;
+}
+
+.gallery-photo-button {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: none;
+  border-radius: 18px;
+  overflow: hidden;
+  background: transparent;
+  cursor: zoom-in;
+}
+
+.gallery-photo-button .gallery-photo {
+  transition: transform 0.3s ease;
+}
+
+.gallery-photo-button:hover .gallery-photo {
+  transform: scale(1.05);
+}
+
+.gallery-photo-button:focus-visible {
+  outline: 3px solid var(--raspberry);
+  outline-offset: 3px;
+}
+
+.gallery-booking {
+  background-color: var(--blush);
+  border-radius: 28px;
+  margin-top: 45px;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.gallery-booking h2 {
+  font-family: var(--heading-font);
+  font-size: 36px;
+  font-weight: 400;
+  margin-bottom: 25px;
+}
+
+.gallery-booking .primary-button {
+  display: inline-block;
+}
+
+/* Gallery Photo Viewer */
+.gallery-lightbox {
+  width: min(94vw, 900px);
+  max-height: 92dvh;
+  margin: auto;
+  padding: 24px;
+  border: none;
+  border-radius: 22px;
+  background-color: var(--espresso);
+  color: var(--cream);
+  text-align: center;
+  position: fixed;
+}
+
+.gallery-lightbox::backdrop {
+  background-color: rgba(30,10, 8, 0.85);
+}
+
+.lightbox-image  {
+  display: block;
+  max-width: 100%;
+  max-height: 65dvh;
+  width: auto;
+  height: auto; 
+  object-fit: contain;
+  border-radius: 12px;
+  margin: 28px auto 0;
+  touch-action: pan-y pinch-zoom;
+}

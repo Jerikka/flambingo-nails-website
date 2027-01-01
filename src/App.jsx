@@ -1,8 +1,23 @@
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
+import {
+  Routes,
+  Route,
+  Link,
+  NavLink,
+  useLocation
+} from 'react-router';
+
+import Gallery, { FeaturedGallery } from './Gallery.jsx';
 import './App.css';
 
 function App() {
   const [menuOpen, setMenuOpen] = useState(false);
+
+  const { pathname } = useLocation();
+
+  useEffect(() => {
+    window.scrollTo(0,0);
+  }, [pathname]);
 
   const bookingUrl = 'https://www.instagram.com/flambingonailss/';
 
@@ -11,17 +26,24 @@ function App() {
 
       <header className="navbar">
 
-        <a href="#home" className="brand">
+        <Link to="/" className="brand">
           <span className="brand-star">✦</span>
           <span className="brand-name">FLAMBINGO</span>
           <span className="brand-script">Nails</span>
-        </a>
+        </Link>
 
         <nav className={`nav-links ${menuOpen ? 'open' : ''}`}>
-          <a href="#home" className="active">Home</a>
+          <NavLink to ="/" end onClick={() => setMenuOpen(false)}>
+            Home
+          </NavLink>
           <a href="#services">Services</a>
-          <a href="#gallery">Gallery</a>
+
+          <NavLink to ="/gallery" end onClick={() => setMenuOpen(false)}>
+            Gallery
+          </NavLink>          
+          
           <a href="#policies">Policies</a>
+          
           <a href="#contact">Contact</a>
         </nav>
 
@@ -46,7 +68,9 @@ function App() {
       </header>
 
       <main>
-
+        <Routes>
+          <Route path="/" element={
+            <>
         <section className="hero" id="home">
 
           <div className="hero-content">
@@ -210,6 +234,16 @@ function App() {
 
         </div>
       </section>
+        <FeaturedGallery />
+        </>
+       } />
+
+       <Route
+          path="/gallery"
+          element={<Gallery bookingUrl={bookingUrl} />}
+        />
+        
+        </Routes>
       </main>
 
     </div>
